@@ -26,7 +26,7 @@ const projects = [
         title: "Press Club Amaravathi",
         role: "Full Stack Developer",
         description: "An official website built to showcase news, members and activities of the Amaravathi press community with clean, informative design.",
-        link: "https://pressclub-amaravathi-frontend.vercel.app/",
+        link: "https://www.pressclubamaravati.com",
         image: "https://res.cloudinary.com/dkdidynja/image/upload/v1770047658/Screenshot_2026-02-02_at_9.24.05_PM_yuh2lz.png"
     },
     {
