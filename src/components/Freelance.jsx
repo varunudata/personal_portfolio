@@ -33,7 +33,7 @@ const projects = [
         title: "Tryyel",
         role: "Backend Developer",
         description: "Property listing platform with filtering, image galleries, and contact forms for a real estate agent.",
-        link: "https://tryyel.vercel.app/",
+        link: "https://tryyel.vercel.app",
         image: "https://res.cloudinary.com/dkdidynja/image/upload/v1770048045/Screenshot_2026-02-02_at_9.30.33_PM_t70ajx.png"
     },
     // {
